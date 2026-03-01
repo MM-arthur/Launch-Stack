@@ -1,0 +1,45 @@
+# 依赖项
+node_modules/
+package-lock.json
+
+# 环境变量
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+.env.example
+
+# 配置文件
+config/config.js
+
+# IDE相关
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# 日志
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 数据库相关
+*.sqlite
+*.sqlite3
+
+# 临时文件
+*.tmp
+*.bak
+
+# 上传的文件缓存
+uploads/
